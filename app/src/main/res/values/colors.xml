@@ -1,0 +1,22 @@
+<resources>
+    <color name="ic_launcher_background">#006B5E</color>
+    <color name="notif_title_text">#101828</color>
+    <color name="notif_subtitle_text">#475467</color>
+    <color name="notif_amount_text">#005B4F</color>
+
+    <color name="notif_food_bg">#FFF3E0</color>
+    <color name="notif_food_fg">#B45309</color>
+    <color name="notif_food_stroke">#FDBA74</color>
+
+    <color name="notif_travel_bg">#E0F2FE</color>
+    <color name="notif_travel_fg">#0369A1</color>
+    <color name="notif_travel_stroke">#7DD3FC</color>
+
+    <color name="notif_daily_bg">#DCFCE7</color>
+    <color name="notif_daily_fg">#15803D</color>
+    <color name="notif_daily_stroke">#86EFAC</color>
+
+    <color name="notif_others_bg">#F3E8FF</color>
+    <color name="notif_others_fg">#7E22CE</color>
+    <color name="notif_others_stroke">#D8B4FE</color>
+</resources>

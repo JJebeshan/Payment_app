@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GPayTracker</string>
+    <string name="notification_listener_label">GPayTracker Payment Listener</string>
+    <string name="notification_channel_name">Payment Categorization</string>
+    <string name="notification_channel_desc">Interactive alerts to categorize Google Pay India payments</string>
+    <string name="category_food">Food</string>
+    <string name="category_travel">Travel</string>
+    <string name="category_daily">Daily</string>
+    <string name="category_others">Others</string>
+    <string name="notif_tap_hint">Tap a category to save, or tap here for notes</string>
+</resources>
